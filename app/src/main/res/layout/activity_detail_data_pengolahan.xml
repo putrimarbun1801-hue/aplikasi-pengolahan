@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="0dp">
+
+    <LinearLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:layout_marginTop="12dp"
+        android:background="?attr/colorPrimary">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/baseline_arrow_back_ios_24"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Detail Pengelohan"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginStart="8dp"
+            android:textColor="@android:color/black" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Card Header -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="PENGOLAHAN TBS BULAN :"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:textColor="#2E7D32"/>
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/tvTanggal"
+                        android:text="01 - 07 - 2025"
+                        android:textSize="14sp"
+                        android:textColor="#555555"
+                        android:layout_marginTop="4dp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Card Tabel -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
+
+                <TableLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:stretchColumns="*"
+                    android:padding="10dp">
+
+                    <TableRow>
+                        <TextView android:text="Restan"/>
+                        <TextView android:text="56.490"/>
+                        <TextView android:text=""/>
+                        <TextView android:text="56.490" />
+                        <TextView android:text=""/>
+                    </TableRow>
+
+                    <TableRow>
+                        <TextView android:text="TBS Masuk"/>
+                        <TextView android:text="561.770"/>
+                        <TextView android:text="34.610" />
+                        <TextView android:text="596.380"/>
+                        <TextView android:text=""/>
+                    </TableRow>
+
+                    <TableRow>
+                        <TextView android:text="Total"/>
+                        <TextView android:text="618.260" />
+                        <TextView android:text="34.610"/>
+                        <TextView android:text="652.870"/>
+                        <TextView android:text=""/>
+                    </TableRow>
+
+                    <TableRow>
+                        <TextView android:text="Restan"/>
+                        <TextView android:text="" />
+                        <TextView android:text=""/>
+                        <TextView
+                            android:id="@+id/restanCol3"
+                            android:text="652.870"/>
+                        <TextView android:text=""/>
+                    </TableRow>
+
+                    <TableRow>
+                        <TextView android:text="Diolah"/>
+                        <TextView android:text="" />
+                        <TextView android:text=""/>
+                        <TextView
+                            android:id="@+id/diolahCol3"
+                            android:text="600.000"/>
+                        <TextView
+                            android:id="@+id/diolahCol4"
+                            android:text="600.000"/>
+                    </TableRow>
+
+                </TableLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Card Keterangan -->
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
+
+                <TableLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:stretchColumns="*"
+                    android:padding="8dp">
+
+                    <TableRow>
+                        <TextView android:text="Jam Olah"/>
+                        <TextView
+                            android:id="@+id/jamOlah2"
+                            android:text="15"/>
+                        <TextView android:text="s/d"/>
+                        <TextView
+                            android:id="@+id/jamOlah4"
+                            android:text="15" />
+                    </TableRow>
+
+                    <TableRow>
+                        <TextView android:text="Kapasitas"/>
+                        <TextView
+                            android:id="@+id/kapasitas2"
+                            android:text="40.000"/>
+                        <TextView android:text="s/d" />
+                        <TextView
+                            android:id="@+id/kapasitas4"
+                            android:text="40.000"/>
+                    </TableRow>
+
+                    <TableRow>
+                        <TextView android:text="Diolah"/>
+                        <TextView
+                            android:id="@+id/olah2"
+                            android:text="13" />
+                        <TextView android:text="+"/>
+                        <TextView
+                            android:id="@+id/olah4"
+                            android:text="11"/>
+                        <TextView android:text="="/>
+                        <TextView
+                            android:id="@+id/olah6"
+                            android:text="23"/>
+                        <TextView android:text="="/>
+                        <TextView
+                            android:id="@+id/olah8"
+                            android:text="265"/>
+                    </TableRow>
+
+                    <TableRow>
+                        <TextView android:text="Restan"/>
+                        <TextView
+                            android:id="@+id/res2"
+                            android:text="33" />
+                        <TextView android:text="+"/>
+                        <TextView
+                            android:id="@+id/res4"
+                            android:text="12"/>
+                        <TextView android:text="+"/>
+                        <TextView
+                            android:id="@+id/res6"
+                            android:text="6"/>
+                        <TextView android:text="="/>
+                        <TextView
+                            android:id="@+id/res8"
+                            android:text="51"/>
+                    </TableRow>
+
+                </TableLayout>
+            </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+    </ScrollView>
+</LinearLayout>

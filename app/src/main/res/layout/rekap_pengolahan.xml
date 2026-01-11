@@ -1,0 +1,211 @@
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <!-- Card pembungkus tabel -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardElevation="4dp"
+            android:layout_marginBottom="8dp">
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TableLayout
+                    android:id="@+id/tableData"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:stretchColumns="*"
+                    android:padding="6dp">
+                    <!-- ================= JUDUL ================= -->
+                    <TableRow> <TextView
+                        android:id="@+id/tvJudul"
+                        android:layout_span="20"
+                        android:text="REKAPITULASI PENERIMAAN DAN PENGOLAHAN T.B.S\n Bulan : Juli 2025"
+                        android:gravity="center"
+                        android:textStyle="bold"
+                        android:textSize="16sp"
+                        android:padding="12dp"
+                        android:background="#A5D6A7"
+                        android:textColor="#040404"/>
+                    </TableRow> <!-- ============ HEADER LEVEL 1 ============ -->
+                    <TableRow
+                        android:background="#4CAF50">
+                        <TextView
+                            android:text="Tgl"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:layout_span="2"
+                            android:text="T.B.S Sendiri"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:padding="6dp"/>
+                        <TextView android:layout_span="4"
+                            android:text="T.B.S Luar"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:layout_span="2"
+                            android:text="Total"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:layout_span="2"
+                            android:text="T.B.S Diolah"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:padding="6dp"/>
+
+                        <TextView
+                            android:layout_height="match_parent"
+                            android:gravity="center"
+                            android:padding="6dp"
+                            android:text="Restan"
+                            android:textStyle="bold" />
+                        <TextView
+                            android:layout_span="2"
+                            android:text="Jam Olah"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:layout_span="2"
+                            android:text="Kapasitas Olah"
+                            android:textStyle="bold"
+                            android:gravity="center"
+                            android:padding="6dp"/>
+                    </TableRow>
+                    <!-- ============ HEADER LEVEL 2 ============ -->
+                    <TableRow
+                        android:background="#C8E6C9">
+                        <TextView
+                            android:text="" />
+                        <TextView
+                            android:text="Hari Ini"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:text="s/d H.I"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:layout_span="2"
+                            android:text="T.B.S Beli"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:layout_span="2"
+                            android:text="T.B.S Titip Olah"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:text="Hari Ini"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:text="s/d H.i"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:text="Hari Ini"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:text="s/d H.i"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:text="" />
+                        <TextView
+                            android:text="Hari Ini"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:text="s/d H.i"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:text="Hari Ini"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:text="s/d H.i"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                    </TableRow>
+                    <!-- ============ HEADER LEVEL 3 ============ -->
+                    <TableRow
+                        android:background="#E8F5E9">
+                        <TextView
+                            android:text="" />
+                        <TextView
+                            android:text="" />
+                        <TextView
+                            android:text="" />
+                        <TextView
+                            android:text="Hari ini"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:text="s/d H.i"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:text="Hari ini"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:text="s/d H.i"
+                            android:gravity="center"
+                            android:textStyle="bold"
+                            android:padding="6dp"/>
+                        <TextView
+                            android:text="" />
+                        <TextView
+                            android:text="" />
+                        <TextView
+                            android:text="" />
+                        <TextView
+                            android:text="" />
+                        <TextView
+                            android:text="" />
+                        <TextView
+                            android:text="" />
+                        <TextView
+                            android:text="" />
+                        <TextView
+                            android:text="" />
+                        <TextView
+                            android:text="" />
+                    </TableRow>
+                </TableLayout>
+            </HorizontalScrollView>
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+</ScrollView>
